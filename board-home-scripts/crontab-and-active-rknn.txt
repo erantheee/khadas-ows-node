@@ -1,0 +1,4 @@
+@reboot sleep 15 && /home/khadas/start_demo.sh
+* * * * * flock -n /tmp/khadas-demo.lock /home/khadas/ensure_demo.sh
+---
+-rw-rw-r-- 1 khadas khadas 1.8M Nov 16 04:03 /home/khadas/khadas-ows-node/artifacts/rk/rk-6s-t44.fp.rknn
